@@ -55,7 +55,6 @@ erDiagram
     }
 ```
 
-(Cole o bloco acima em https://mermaid.live para gerar a imagem do diagrama para a entrega.)
 
 ## 3. Organização em camadas
 
