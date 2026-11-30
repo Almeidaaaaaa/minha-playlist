@@ -1,0 +1,7 @@
+# senha local (NUNCA subir)
+src/main/resources/application-local.properties
+
+# arquivos gerados / da IDE
+target/
+.idea/
+*.imlS
